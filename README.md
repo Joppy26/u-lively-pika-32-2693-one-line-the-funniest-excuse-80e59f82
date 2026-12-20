@@ -6,7 +6,7 @@
 
 Bounty: https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82
 
-> Sorry, I can't come in today; I ate gas-station sushi to prove a point, and the point is now proving itself in both directions.
+> Sorry, I can't come in; I ate 2 a.m. gas-station sushi to win a $20 bet, and I'm returning the sushi both ways, minus my dignity, and I still owe the $20.
 
 ## Approach
 
@@ -19,7 +19,7 @@ Candidates considered:
 
 Candidate 1 won because it is self-incriminating (nobody had to eat that sushi), specific, and the punchline escalates without naming anything graphic. The other candidates leaned on stock setups (fake cough, spider, toddler) that a pairwise judge has likely seen variants of.
 
-One revision pass: the draft opened with a flat "I can't work today," so it was rewritten to sound like an actual phone call to a boss ("Sorry, I can't come in today;"), hyphenated "gas-station" for a cleaner read, and tightened "currently proving" to "now proving" so the reversal lands faster. Final line is 127 characters, 128 bytes in `entry.txt` with the trailing newline, inside the 160 limit.
+Revision passes: the draft opened with a flat "I can't work today," so it was rewritten to sound like an actual phone call to a boss ("Sorry, I can't come in;") with "gas-station" hyphenated for a cleaner read. A later sharpening replaced the abstract "to prove a point" with concrete stakes (2 a.m. sushi eaten to win a $20 bet) and stacked three losses at the end: the sushi returning both ways, the dignity gone, and the $20 still owed, so the last words are a callback punchline. Final line is 154 characters, 155 bytes in `entry.txt` with the trailing newline, inside the 159-character limit.
 
 ## Run
 

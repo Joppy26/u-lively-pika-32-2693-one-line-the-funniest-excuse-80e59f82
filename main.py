@@ -5,8 +5,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Sorry, I can't come in today; I ate gas-station sushi to prove a point, "
-    "and the point is now proving itself in both directions."
+    "Sorry, I can't come in; I ate 2 a.m. gas-station sushi to win a $20 bet, "
+    "and I'm returning the sushi both ways, minus my dignity, and I still owe the $20."
 )
 
 
